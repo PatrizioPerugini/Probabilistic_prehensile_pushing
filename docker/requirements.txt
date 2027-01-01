@@ -1,0 +1,9 @@
+# Versions tested with Python 3.10.13. SciPy 1.9.1 is the version named in the paper, the others are our choice.
+# utils/fast_mc.py also imports gurobipy, which is not listed here: only the unused class MotionConeG needs it.
+numpy==1.23.5
+scipy==1.9.1
+sympy==1.11.1
+dill==0.3.6
+matplotlib==3.6.3
+opencv-python-headless==4.7.0.72
+rtree==1.0.1
